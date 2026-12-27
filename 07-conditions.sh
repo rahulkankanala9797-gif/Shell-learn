@@ -11,6 +11,6 @@ elif [ $marks -lt 60 ]; then
     echo "second class"
 elif [ $marks -lt 75 ]; then
     echo "First class"
-elif
+else
     echo "Distinction"
 fi
