@@ -15,3 +15,9 @@ else
     echo "${2}...success"
 fi
 }
+    echo "proceeding.."
+    dnf install nginx -y
+    validate $? "nginx installation"
+    dnf install mysql -y
+    validate $? "mysql installation"
+    echo "still proceeded"
