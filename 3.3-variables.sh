@@ -3,7 +3,7 @@
 Start_time=$(date +%s)
 echo "Script start time of execution: $Start_time"
 
-sleep =10
+sleep 10
 
 End_time=$(date +%s)
 echo "Script end time of execution: $End_time"
