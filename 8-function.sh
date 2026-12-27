@@ -16,7 +16,7 @@ else
 fi
 }
     echo "proceeding.."
-    dnf install nginxx -y
+    dnf install nginx -y
     validate $? "nginx installation"
     dnf install mysql -y
     validate $? "mysql installation"
