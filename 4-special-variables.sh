@@ -15,4 +15,4 @@ echo "PID of the command running in background now: $!"
 wait $!
 echo "Line number: $LINENO"
 echo "previous command exit status: $?"
-echo "total time executed for the script: $seconds"
+echo "total time executed for the script: $SECONDS"
