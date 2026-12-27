@@ -11,4 +11,4 @@ Add=COUNT+1
 echo "print number: $COUNT"
 
 FRUITS=("Apple" "Banana" "Pappaya")
-echo "All fruits: ($FRUITS[@])"
+echo "All fruits: ${FRUITS[@]}"
